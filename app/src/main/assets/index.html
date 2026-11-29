@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>XavierStudio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" class="app">
+  <aside id="sidebar" class="sidebar" aria-label="Percakapan">
+    <div class="sb-head">
+      <div class="brand"><span class="brand-mark" data-icon="spark"></span><span class="brand-name">XavierStudio</span></div>
+      <button class="icon-btn" id="sb-close" aria-label="Tutup sidebar" data-icon="panel"></button>
+    </div>
+    <button class="new-chat" id="new-chat"><span data-icon="plus"></span><span>Percakapan baru</span></button>
+    <div class="sb-label">Percakapan</div>
+    <nav class="convlist" id="convlist"></nav>
+    <div class="sb-foot">
+      <button class="sb-item" id="open-settings"><span data-icon="sliders"></span><span>Pengaturan</span></button>
+      <button class="sb-item" id="open-info"><span data-icon="info"></span><span>Info Z.ai</span></button>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn" id="sb-open" aria-label="Buka sidebar" data-icon="panel"></button>
+      <div class="title" id="title">XavierStudio</div>
+      <button class="chip" id="model-btn" aria-label="Pilih model"><span id="model-name">glm-5.4</span><span data-icon="chevron"></span></button>
+      <button class="icon-btn" id="top-new" aria-label="Percakapan baru" data-icon="plus"></button>
+    </header>
+
+    <div class="scroll" id="scroll"><div class="messages" id="messages"></div></div>
+
+    <footer class="composer-wrap">
+      <div class="composer">
+        <textarea id="input" rows="1" placeholder="Tulis pesan…" aria-label="Pesan"></textarea>
+        <button class="send" id="send" aria-label="Kirim"></button>
+      </div>
+      <div class="foot-note">Tanggapan AI bisa keliru. Periksa kembali hal penting.</div>
+    </footer>
+  </main>
+</div>
+
+<div id="sheets"></div>
+<div id="toast" role="status"></div>
+
+<script src="icons.js"></script>
+<script src="md.js"></script>
+<script src="zai.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
